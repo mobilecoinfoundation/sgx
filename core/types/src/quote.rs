@@ -1,4 +1,4 @@
-// Copyright (c) 2022-2024 The MobileCoin Foundation
+// Copyright (c) 2022-2027 The MobileCoin Foundation
 //! Quote types
 
 use crate::{
